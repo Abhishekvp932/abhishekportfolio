@@ -12,12 +12,10 @@ export default function Footer() {
     >
       <div className="flex flex-col md:flex-row justify-between items-center gap-6">
         
-        {/* Contact Info */}
+        
         <div className="text-center md:text-left">
           <h2 className="text-2xl font-bold text-white mb-2">Let's Connect</h2>
-          {/* <p className="text-slate-400 font-light max-w-sm mb-4">
-            I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
-          </p> */}
+         
           <div className="flex flex-col gap-2 text-sm text-slate-300">
              <span className="flex items-center gap-2 justify-center md:justify-start">
                <Mail className="w-4 h-4 text-indigo-400" /> abhishekvp.personal@gmail.com
@@ -31,7 +29,7 @@ export default function Footer() {
           </div>
         </div>
         
-        {/* Social Links */}
+      
         <div className="flex items-center gap-4">
           <a href="https://github.com/Abhishekvp932" target="_blank" rel="noreferrer" className="p-3 rounded-full bg-slate-900 border border-slate-800 text-slate-400 hover:bg-slate-800 hover:text-white transition-all hover:scale-110">
             <span className="sr-only">GitHub</span>

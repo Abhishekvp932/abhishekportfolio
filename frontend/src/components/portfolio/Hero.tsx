@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <section className="py-24 md:py-32 flex flex-col md:flex-row items-center justify-between min-h-[85vh] gap-12">
       
-      {/* Text Content */}
+      
       <motion.div 
         initial={{ opacity: 0, x: -50 }}
         animate={{ opacity: 1, x: 0 }}
@@ -54,7 +54,9 @@ export default function Hero() {
         </motion.div>
       </motion.div>
 
-      {/* Hero Image */}
+     
+
+     
       <motion.div 
         initial={{ opacity: 0, scale: 0.8, rotate: -5 }}
         animate={{ opacity: 1, scale: 1, rotate: 0 }}

@@ -11,6 +11,7 @@ const DUMMY_PROJECTS = [
     githubUrl: 'https://github.com/Abhishekvp932/Aura-Ecommerce',
     liveUrl: 'https://aura-ecommerce.onrender.com/'
   },
+  
   {
     id: 2,
     title: 'CareSlot - Doctor Appointment System',
